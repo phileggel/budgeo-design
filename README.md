@@ -18,3 +18,4 @@ in the spec repository) and in the code.
 
 | View | Mock | Frontend spec |
 | ---- | ---- | ------------- |
+| `shell` | [views/shell](views/shell) | `surfaces/frontend/shell.md` |
