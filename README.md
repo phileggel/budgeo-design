@@ -16,6 +16,11 @@ in the spec repository) and in the code.
 
 ## Views
 
-| View | Mock | Frontend spec |
-| ---- | ---- | ------------- |
-| `shell` | [views/shell](views/shell) | `surfaces/frontend/shell.md` |
+<!-- views -->
+| View | Current mock | Spec |
+|---|---|---|
+| `accounts` | [views/accounts/](views/accounts/) | docs/spec/README.md § accounts |
+| `categories` | [views/categories/](views/categories/) | docs/spec/README.md § categories |
+| `shell` | [views/shell/](views/shell/) | docs/spec/README.md § shell |
+| `shortcuts` | [views/shortcuts/](views/shortcuts/) | docs/spec/README.md § shortcuts |
+<!-- /views -->
