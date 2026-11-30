@@ -21,6 +21,7 @@ in the spec repository) and in the code.
 |---|---|---|
 | `accounts` | [views/accounts/](views/accounts/) | docs/spec/README.md § accounts |
 | `categories` | [views/categories/](views/categories/) | docs/spec/README.md § categories |
+| `import` | [views/import/](views/import/) | docs/spec/README.md § import |
 | `shell` | [views/shell/](views/shell/) | docs/spec/README.md § shell |
 | `shortcuts` | [views/shortcuts/](views/shortcuts/) | docs/spec/README.md § shortcuts |
 <!-- /views -->
