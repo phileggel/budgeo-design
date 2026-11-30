@@ -25,4 +25,5 @@ in the spec repository) and in the code.
 | `payees` | [views/payees/](views/payees/) | docs/spec/README.md § payees |
 | `shell` | [views/shell/](views/shell/) | docs/spec/README.md § shell |
 | `shortcuts` | [views/shortcuts/](views/shortcuts/) | docs/spec/README.md § shortcuts |
+| `transactions` | [views/transactions/](views/transactions/) | docs/spec/README.md § transactions |
 <!-- /views -->
