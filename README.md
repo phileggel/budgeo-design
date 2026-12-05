@@ -19,11 +19,11 @@ in the spec repository) and in the code.
 <!-- views -->
 | View | Current mock | Spec |
 |---|---|---|
-| `accounts` | [views/accounts/](views/accounts/) | /home/phil/projects/Budgeo/docs/spec/README.md § accounts |
-| `categories` | [views/categories/](views/categories/) | /home/phil/projects/Budgeo/docs/spec/README.md § categories |
-| `import` | [views/import/](views/import/) | /home/phil/projects/Budgeo/docs/spec/README.md § import |
-| `payees` | [views/payees/](views/payees/) | /home/phil/projects/Budgeo/docs/spec/README.md § payees |
-| `shell` | [views/shell/](views/shell/) | /home/phil/projects/Budgeo/docs/spec/README.md § shell |
-| `shortcuts` | [views/shortcuts/](views/shortcuts/) | /home/phil/projects/Budgeo/docs/spec/README.md § shortcuts |
-| `transactions` | [views/transactions/](views/transactions/) | /home/phil/projects/Budgeo/docs/spec/README.md § transactions |
+| `accounts` | [views/accounts/](views/accounts/) | docs/spec/README.md § accounts |
+| `categories` | [views/categories/](views/categories/) | docs/spec/README.md § categories |
+| `import` | [views/import/](views/import/) | docs/spec/README.md § import |
+| `payees` | [views/payees/](views/payees/) | docs/spec/README.md § payees |
+| `shell` | [views/shell/](views/shell/) | docs/spec/README.md § shell |
+| `shortcuts` | [views/shortcuts/](views/shortcuts/) | docs/spec/README.md § shortcuts |
+| `transactions` | [views/transactions/](views/transactions/) | docs/spec/README.md § transactions |
 <!-- /views -->
